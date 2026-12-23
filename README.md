@@ -9,7 +9,7 @@ Graphics engineer at **Hyundai AutoEver**. B.S. in Mechanical Engineering, worki
 | [Game Engine](https://winteradio.github.io/engine.html) | [Particle & SPH](https://winteradio.github.io/fluid.html) | [Human Animation](https://winteradio.github.io/lab.html) |
 |:---:|:---:|:---:|
 | <a href="https://winteradio.github.io/engine.html"><img src="https://winteradio.github.io/assets/portfolio/directional.webp" height="130" alt="Dragons under a directional light in Game Engine"></a> | <a href="https://winteradio.github.io/fluid.html"><img src="https://winteradio.github.io/assets/portfolio/fluid.webp" height="130" alt="2D SPH particles in DirectX 11"></a> | <a href="https://winteradio.github.io/lab.html"><img src="https://winteradio.github.io/assets/portfolio/walk.webp" height="130" alt="Character tracking a BVH walking motion"></a> |
-| 2023.03 – present | 2021 – 2023.06 | 2021.08 – 2022.03 |
+| 2025.12 – present | 2021 – 2023.06 | 2021.08 – 2022.03 |
 
 ### Game Engine
 
