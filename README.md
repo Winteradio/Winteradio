@@ -2,13 +2,13 @@
 
 Graphics engineer at **Hyundai AutoEver**. B.S. in Mechanical Engineering, working on renderers and physics simulation in C++.
 
-**Portfolio → [winteradio.github.io](https://winteradio.github.io/)** · tot4766@gmail.com · [LinkedIn](https://www.linkedin.com/in/wonmock-lee-642302216/) · [Blog](https://gong-si.tistory.com/)
+**Portfolio → [English](https://winteradio.github.io/en/) · [한국어](https://winteradio.github.io/)** · tot4766@gmail.com · [LinkedIn](https://www.linkedin.com/in/wonmock-lee-642302216/) · [Blog](https://gong-si.tistory.com/)
 
 ## Projects
 
-| [Game Engine](https://winteradio.github.io/engine.html) | [Particle & SPH](https://winteradio.github.io/fluid.html) | [Human Animation](https://winteradio.github.io/lab.html) |
+| [Game Engine](https://winteradio.github.io/en/engine.html) | [Particle & SPH](https://winteradio.github.io/en/fluid.html) | [Human Animation](https://winteradio.github.io/en/lab.html) |
 |:---:|:---:|:---:|
-| <a href="https://winteradio.github.io/engine.html"><img src="https://winteradio.github.io/assets/portfolio/directional.webp" height="130" alt="Dragons under a directional light in Game Engine"></a> | <a href="https://winteradio.github.io/fluid.html"><img src="https://winteradio.github.io/assets/portfolio/fluid.webp" height="130" alt="2D SPH particles in DirectX 11"></a> | <a href="https://winteradio.github.io/lab.html"><img src="https://winteradio.github.io/assets/portfolio/walk.webp" height="130" alt="Character tracking a BVH walking motion"></a> |
+| <a href="https://winteradio.github.io/en/engine.html"><img src="https://winteradio.github.io/assets/portfolio/directional.webp" height="130" alt="Dragons under a directional light in Game Engine"></a> | <a href="https://winteradio.github.io/en/fluid.html"><img src="https://winteradio.github.io/assets/portfolio/fluid.webp" height="130" alt="2D SPH particles in DirectX 11"></a> | <a href="https://winteradio.github.io/en/lab.html"><img src="https://winteradio.github.io/assets/portfolio/walk.webp" height="130" alt="Character tracking a BVH walking motion"></a> |
 | 2025.12 – present | 2021 – 2023.06 | 2021.08 – 2022.03 |
 
 ### Game Engine
@@ -22,10 +22,10 @@ Graphics engineer at **Hyundai AutoEver**. B.S. in Mechanical Engineering, worki
 
 | Sub project | Core | |
 |---|---|---|
-| [Container](https://github.com/Winteradio/Container) | Robin Hood HashTable, Arena, LinearArena, TLSFArena | [Details](https://winteradio.github.io/container.html) |
-| [Memory](https://github.com/Winteradio/MemoryPool) | Mark & Sweep GC with a time budget for purge | [Details](https://winteradio.github.io/memory.html) |
-| [ECS](https://github.com/Winteradio/ECS-with-Scene-and-Node) | Entity, Component, Node, and a System graph sorted by dependency | [Details](https://winteradio.github.io/ecs.html) |
-| [Reflection](https://github.com/Winteradio/Reflection) | `GENERATE` / `PROPERTY` / `METHOD` macros, TypeInfo, Cast | [Details](https://winteradio.github.io/reflection.html) |
+| [Container](https://github.com/Winteradio/Container) | Robin Hood HashTable, Arena, LinearArena, TLSFArena | [Details](https://winteradio.github.io/en/container.html) |
+| [Memory](https://github.com/Winteradio/MemoryPool) | Mark & Sweep GC with a time budget for purge | [Details](https://winteradio.github.io/en/memory.html) |
+| [ECS](https://github.com/Winteradio/ECS-with-Scene-and-Node) | Entity, Component, Node, and a System graph sorted by dependency | [Details](https://winteradio.github.io/en/ecs.html) |
+| [Reflection](https://github.com/Winteradio/Reflection) | `GENERATE` / `PROPERTY` / `METHOD` macros, TypeInfo, Cast | [Details](https://winteradio.github.io/en/reflection.html) |
 
 ### Particle & SPH
 
